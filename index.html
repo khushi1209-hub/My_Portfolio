@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushi Singh | Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS (Animate On Scroll) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <!-- CSS Framework Mapping -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= LOADER ================= -->
+    <div class="loader-container">
+        <div class="krypton-shield">
+            <div class="shield-inner"></div>
+        </div>
+        <div class="loader-text">INITIALIZING PORTFOLIO...</div>
+    </div>
+
+    <!-- ================= CURSOR ================= -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- ================= SCROLL PROGRESS BAR ================= -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- ================= AMBIENT LAYER & KINETIC BACKGROUND ================= -->
+    <div class="ambient-bg">
+        <div class="glowing-orb orb-1"></div>
+        <div class="glowing-orb orb-2"></div>
+        <div class="light-beam beam-1"></div>
+        <div class="light-beam beam-2"></div>
+        <div id="particles-container"></div>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="main-header">
+        <div class="logo">
+            Khushi<span>.</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item active">Home</a></li>
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#skills" class="nav-item">Skills</a></li>
+                <li><a href="#experience" class="nav-item">Experience</a></li>
+                <li><a href="#projects" class="nav-item">Projects</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- ================= FIXED SIDE SOCIALS ================= -->
+    <div class="side-socials">
+        <a href="https://github.com/Khushi121906" target="_blank" class="social-icon-link"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/khushi-singh-12a7b7321/" target="_blank" class="social-icon-link"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:ks9994908@gmail.com" class="social-icon-link"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <p class="hero-welcome">HELLO THERE 👋</p>
+            <h1 class="hero-title">
+                Hi, I'm <span class="highlight-text">Khushi Singh</span>
+            </h1>
+            <h2 class="hero-subtitle">
+                <span class="typing-text"></span>
+            </h2>
+            <p class="hero-description">
+                Computer Science Engineering student passionate about creating beautiful, responsive, and highly interactive web experiences utilizing modern glassmorphism UI structures and robust engineering principles.
+            </p>
+            <div class="hero-ctas">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="#projects" class="btn btn-secondary">View Projects</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse-scroll"></div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT ME ================= -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About <span class="highlight-text">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-card glass-card" data-aos="fade-right">
+                    <p>
+                        Hi, I'm <strong>Khushi Singh</strong>, a Computer Science Engineering student with a core drive for high-fidelity web development, logical problem-solving, and clean interface designs. I look at programming as a space to construct complex backend mechanics paired with premium front-facing elements.
+                    </p>
+                    <p>
+                        Currently, I am expanding my foundational engineering paradigms across <strong>C++ Data Structures & Algorithms</strong>, object-oriented infrastructure, and modular modern full-stack web applications.
+                    </p>
+                    <p>
+                        My objective is to grow into an elite <strong>Web Developer</strong>, engineering real-world software components, contributing to active developer hubs, and testing the limits of interactive user workflows.
+                    </p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card glass-card" data-aos="zoom-in">
+                        <i class="fas fa-code stat-icon"></i>
+                        <h3>Web Developer</h3>
+                        <p>Building highly responsive interactive architectures</p>
+                    </div>
+                    <div class="stat-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fas fa-laptop-code stat-icon"></i>
+                        <h3>C++ Learner</h3>
+                        <p>Deep-diving into complex DSA & OOP patterns</p>
+                    </div>
+                    <div class="stat-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fab fa-react stat-icon"></i>
+                        <h3>React.js</h3>
+                        <p>Constructing modern dynamic functional state layouts</p>
+                    </div>
+                    <div class="stat-card glass-card" data-aos="zoom-in" data-aos-delay="300">
+                        <i class="fab fa-node-js stat-icon"></i>
+                        <h3>Node.js</h3>
+                        <p>Asynchronous runtime execution & backend services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My <span class="highlight-text">Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card" data-aos="fade-up">
+                    <div class="skill-header">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3>C++</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="transform: scaleX(0.85);"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-header">
+                        <i class="fas fa-cubes skill-icon"></i>
+                        <h3>OOPS</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="transform: scaleX(0.80);"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-header">
+                        <i class="fab fa-html5 skill-icon"></i>
+                        <h3>HTML</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="transform: scaleX(0.95);"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-header">
+                        <i class="fab fa-css3-alt skill-icon"></i>
+                        <h3>CSS</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="transform: scaleX(0.90);"></div>
+                    </div>
+                </div>
+                <div class="skill-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-header">
+                        <i class="fab fa-python skill-icon"></i>
+                        <h3>Python</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="transform: scaleX(0.75);"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= JOURNEY / CURRENT LEARNING ================= -->
+    <section class="learning section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Journey & <span class="highlight-text">Focus</span></h2>
+            <div class="timeline-container">
+                <div class="timeline-item left" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-tag tag-learning">Active Dev</span>
+                        <h3>C++ Core Mastery</h3>
+                        <h4>Object-Oriented Logic</h4>
+                        <p class="timeline-date">Current</p>
+                        <p>Expanding structural logic across low-level algorithms, advanced data references, pointer allocations, and custom template systems.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-tag tag-learning">Core Systems</span>
+                        <h3>Data Structures & Algorithms</h3>
+                        <h4>Problem Solving Matrix</h4>
+                        <p class="timeline-date">Current</p>
+                        <p>Refining execution performance using array matrices, non-linear linked paths, trees, storage stacks, and continuous platform training.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-tag tag-learning">Frontend Engine</span>
+                        <h3>React.js Ecosystem</h3>
+                        <h4>Modern Layout Framework</h4>
+                        <p class="timeline-date">Current</p>
+                        <p>Constructing high-performance single-page web spaces managing lifecycle hooks, asynchronous processing threads, and responsive view states.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="experience section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Professional <span class="highlight-text">Track</span></h2>
+            <div class="timeline-container">
+                <div class="timeline-item right" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-tag tag-intern">Internship</span>
+                        <h3>Web Development Intern</h3>
+                        <h4>SAM AI Technologies</h4>
+                        <p class="timeline-date">Present</p>
+                        <p>Coordinating modern tech layout implementations, responsive layout structuring, data-driven interfaces, and evaluating active product deployment flows.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ACHIEVEMENTS ================= -->
+    <section class="achievements section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Milestones & <span class="highlight-text">Wins</span></h2>
+            <div class="achievements-grid">
+                <div class="achievement-card glass-card" data-aos="fade-up">
+                    <i class="fas fa-trophy achievement-icon"></i>
+                    <div>
+                        <h3>NIRMAN Hackathon</h3>
+                        <p>Collaborated under rapid time constraints to build automated modern solutions targeted to mitigate actual systemic infrastructure issues.</p>
+                    </div>
+                </div>
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-award achievement-icon"></i>
+                    <div>
+                        <h3>National Level Project Competition</h3>
+                        <p>Presented software applications before specialized panel domains, evaluating efficiency metrics and production scaling potential.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="projects section-padding">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Featured <span class="highlight-text">Projects</span></h2>
+        <div class="projects-grid">
+            
+            <div class="project-card glass-card" data-aos="fade-up">
+                <div class="project-img-wrapper">
+                    <img src="assets/nexora.jpeg" alt="Nexora Cloud Hub Interface" class="project-placeholder-img">
+                </div>
+                <div class="project-content">
+                    <h3>Nexora</h3>
+                    <p>An advanced centralized cloud deployment hub engineered to connect microservices and automate data pipelines with instantaneous metric diagnostics.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">React.js</span>
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">REST APIs</span>
+                    </div>
+                    <div class="hero-ctas">
+                        <a href="#" class="btn btn-primary btn-small">Live Demo</a>
+                        <a href="https://github.com/Khushi121906" target="_blank" class="btn btn-secondary btn-small">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-img-wrapper">
+                    <img src="assets/persona.jpg" alt="Persona AI Analytics Dashboard" class="project-placeholder-img">
+                </div>
+                <div class="project-content">
+                    <h3>Persona</h3>
+                    <p>A smart, AI-driven identity analytical framework built to process localized contextual tracking metrics and handle complex user customization profile maps safely.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Tailwind CSS</span>
+                        <span class="project-tag">Machine Learning</span>
+                    </div>
+                    <div class="hero-ctas">
+                        <a href="#" class="btn btn-primary btn-small">Live Demo</a>
+                        <a href="https://github.com/Khushi121906" target="_blank" class="btn btn-secondary btn-small">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-img-wrapper">
+                    <img src="assets/island.jpeg" alt="Island Survivor Game Engine Preview" class="project-placeholder-img">
+                </div>
+                <div class="project-content">
+                    <h3>Island Survivor</h3>
+                    <p>A complex browser mechanics adventure game engine managing continuous data states, algorithm paths, entity trackers, and physics checks in real time.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML5 Canvas</span>
+                        <span class="project-tag">JavaScript ES6</span>
+                        <span class="project-tag">OOP Logic</span>
+                    </div>
+                    <div class="hero-ctas">
+                        <a href="#" class="btn btn-primary btn-small">Live Demo</a>
+                        <a href="https://github.com/Khushi121906" target="_blank" class="btn btn-secondary btn-small">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact <span class="highlight-text">Me</span></h2>
+            <div class="about-grid">
+                <div class="contact-info glass-card" data-aos="fade-right">
+                    <h3>Let's Build Something Amazing 🚀</h3>
+                    <p>Open for software internships, collaborative open-source targets, and complex system application opportunities.</p>
+                    <div class="stat-card" style="padding: 1rem 0; background: transparent; box-shadow: none;">
+                        <p style="margin-bottom: 0.8rem;"><i class="fas fa-envelope" style="color: var(--primary-blue); margin-right: 10px;"></i> <a href="mailto:ks9994908@gmail.com" style="color: var(--text-pure); text-decoration: none;">ks9994908@gmail.com</a></p>
+                        <p style="margin-bottom: 0.8rem;"><i class="fab fa-linkedin" style="color: var(--primary-blue); margin-right: 10px;"></i> <a href="https://www.linkedin.com/in/khushi-singh-12a7b7321/" target="_blank" style="color: var(--text-muted); text-decoration: none;">linkedin.com/in/khushi-singh-12a7b7321/</a></p>
+                        <p style="margin-bottom: 0px;"><i class="fab fa-github" style="color: var(--primary-blue); margin-right: 10px;"></i> <a href="https://github.com/Khushi121906" target="_blank" style="color: var(--text-muted); text-decoration: none;">github.com/Khushi121906</a></p>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-card" data-aos="fade-left" onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="Your Name" style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 4px; color: var(--text-pure); margin-bottom: 1rem; font-family: var(--font-body);">
+                    <input type="email" placeholder="Your Email" style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 4px; color: var(--text-pure); margin-bottom: 1rem; font-family: var(--font-body);">
+                    <textarea rows="5" placeholder="Your Message" style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 4px; color: var(--text-pure); margin-bottom: 1.5rem; font-family: var(--font-body); resize: none;"></textarea>
+                    <button class="btn btn-primary" type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer style="border-top: 1px solid var(--glass-border); padding: 4rem 0; text-align: center; background: rgba(3,5,14,0.8);">
+        <div class="container">
+            <h2 style="font-family: var(--font-heading); margin-bottom: 1rem;">Khushi Singh</h2>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">Designed & Developed with ❤️ by Khushi Singh</p>
+            <div style="display: flex; justify-content: center; gap: 1.5rem;">
+                <a href="https://github.com/Khushi121906" target="_blank" style="color: var(--text-muted); font-size: 1.3rem; transition: color 0.3s;"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/khushi-singh-12a7b7321/" target="_blank" style="color: var(--text-muted); font-size: 1.3rem; transition: color 0.3s;"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:ks9994908@gmail.com" style="color: var(--text-muted); font-size: 1.3rem; transition: color 0.3s;"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= BACK TO TOP FLOATING BUTTON ================= -->
+    <button id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- CDN Script Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
